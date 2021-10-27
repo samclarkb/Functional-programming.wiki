@@ -11,6 +11,14 @@ const split = 'Hello World. How are you doing?'
 const splittest = split.split(' ', 3).                 
 console.log(splittest)
 
+const test = fetch('./dataset.json') 
+	.then(results => results.json()) 
+	.then(data =>  
+		data.map(function (item, index) {   
+			console.log(item, index)   
+		})    
+	)    
+
 
 
  ** dag 3 (woensdag 27-10-21):**
