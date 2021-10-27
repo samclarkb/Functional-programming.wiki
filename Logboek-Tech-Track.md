@@ -7,10 +7,12 @@ Introductie van de seminar en kennis gemaakt met mijn supportgroep.
 
 We zijn de dag begonnen met een korte recap van Blok tech. Hierin werden de voldende zaken behandeld: Node.js, Terminal, Npm, Javascript. Hierna ben ik samen met een deel van mijn support groep gaan zitten en hebben we de Json file ingeladen. Hierna zijn we gaan kijken naar manieren om hoe we de dataset kunnen opschonen. Mijn doel is om de antwoorden die bestaan uit meerde antwoorden, op te schonen. Dit wil ik doen door de antwoorden in een array te zetten. Na wat research lijkt split() de beste manier te zijn. Het lukt me nog niet om de functie toe te passen op één speciefieke vraag die meerdere keren terugkomt. 
 
+```Js
 const split = 'Hello World. How are you doing?'     
 const splittest = split.split(' ', 3).                 
 console.log(splittest)
-
+```
+```Js
 const test = fetch('./dataset.json') 
 	.then(results => results.json()) 
 	.then(data =>  
@@ -18,6 +20,7 @@ const test = fetch('./dataset.json')
 			console.log(item, index)   
 		})    
 	)    
+```
 
 
 
