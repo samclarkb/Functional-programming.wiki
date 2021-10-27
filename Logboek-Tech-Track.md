@@ -26,9 +26,9 @@ const test = fetch('./dataset.json')
 
 ## dag 3 (woensdag 27-10-21):
 
-## dag 4 (28-10-21):
+## dag 4 (donderdag 28-10-21):
 
-## dag 5 (29-10-21):
+## dag 5 (vrijdag 29-10-21):
 
 
 
