@@ -2,8 +2,6 @@
 
 Introductie van de seminar en kennis gemaakt met mijn supportgroep.
 
-***
-
 
 ## **dag 2 (dinsdag 26-10-21):**
 
@@ -12,7 +10,7 @@ We zijn de dag begonnen met een korte recap van Blok tech. Hierin werden de vold
 const split = 'Hello World. How are you doing?'     
 const splittest = split.split(' ', 3).                 
 console.log(splittest)
-***
+
 
 
 ## **- dag 3 (woensdag 27-10-21):**
