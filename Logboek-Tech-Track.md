@@ -28,6 +28,16 @@ const test = fetch('./dataset.json')
 
 Tijdens het zoeken naar oplossingen kwam ik regelmatig functions tegen die async await gebruikte. Dit kwam mij bekend voor alleen wist ik niet meer hoe dit precies werkte. [Dit](https://www.youtube.com/watch?v=_8gHHBlbziw) youtube filmpje heeft mij geholpen bij het opschroeven van mijn kennis over async await.
 
+Korte samenvatting Async await:
+Normaal gesproken leest Javascript code chronologisch van boven naar beneden. In de onderstaande code zal
+
+voert één taak per keer uit
+
+```Js
+console.log('hallo')
+console.log('tot ziens')
+```
+
 
 
 ## dag 4 (donderdag 28-10-21):
