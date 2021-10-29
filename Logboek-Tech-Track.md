@@ -1,17 +1,20 @@
 ## **dag 1 (maandag 25-10-21):**
 
-Introductie van de seminar en kennis gemaakt met mijn supportgroep.
+Vandaag was het de eerste dag van de Tech Track. We zijn de dag begonnen met een kleine introductie over hoe de aankomende periode eruit gaat zien. Het is mij nog niet helemaal duidelijk wat de bedoeling is van alle vakken, maar wat ik ervan begrijp is het semester opgedeeld in drie vakken waar je totaal negen studiepunten voor kan halen. 
+Na de introductie zijn er supportgroepen gevormd en hebben de supportgroepen kennis met elkaar gemaakt. een supportgroep is een groep van ongeveer zes studenten waarmee je de aankomende zes weken mee gaat samenwerken. Binnen de supportgroepen hebben we even doorgenomen wat iedereen zijn niveau is binnen het vak.
 
 
 ## **dag 2 (dinsdag 26-10-21):**
 
-We zijn de dag begonnen met een korte recap van Blok tech. Hierin werden de voldende zaken behandeld: Node.js, Terminal, Npm, Javascript. Hierna ben ik samen met een deel van mijn support groep gaan zitten en hebben we de Json file ingeladen. Hierna zijn we gaan kijken naar manieren om hoe we de dataset kunnen opschonen. Mijn doel is om de antwoorden die bestaan uit meerde antwoorden, op te schonen. Dit wil ik doen door de antwoorden in een array te zetten. Na wat research lijkt split() de beste manier te zijn. Het lukt me nog niet om de functie toe te passen op één speciefieke vraag die meerdere keren terugkomt. 
+We zijn de dag begonnen met een korte recap van Blok tech. Hierin zijn de voldende zaken behandeld: Node.js, Terminal, Npm, Javascript. Ik schrok een beetje omdat ik merkte dat mijn kennis betreft Javascript niet goed genoeg is. Het werd mij duidelijk dat we looping regelmatig gaan gebruiken aankomende periode, dus naar aanleiding hiervan heb ik deze tutorial bekeken om mijn kennis betreft looping in Javascript een beetje op te schroeven.
 
-```Js
-const split = 'Hello World. How are you doing?'     
-const splittest = split.split(' ', 3).                 
-console.log(splittest)
-```
+Bevindingen van de turotial:
+
+
+
+
+Samen met mijn supportgroep hebben we vandaag ook de json file opgehaald in Javascript. De onderstaande code zorgt ervoor dat de json file wordt opgehaald.
+
 ```Js
 const test = fetch('./dataset.json') 
 	.then(results => results.json()) 
@@ -22,27 +25,76 @@ const test = fetch('./dataset.json')
 	)    
 ```
 
-
-
 ## dag 3 (woensdag 27-10-21):
 
-Tijdens het zoeken naar oplossingen kwam ik regelmatig functions tegen die async await gebruikte. Dit kwam mij bekend voor alleen wist ik niet meer hoe dit precies werkte. [Dit](https://www.youtube.com/watch?v=_8gHHBlbziw) youtube filmpje heeft mij geholpen bij het opschroeven van mijn kennis over async await.
+Tijdens het zoeken naar oplossingen kwam ik regelmatig functions tegen die async await gebruikte. Dit kwam mij bekend voor alleen wist ik niet meer hoe dit precies werkte. [Dit] youtube filmpje heeft mij geholpen bij het opschroeven van mijn kennis over looping in Javascript.
 
-Korte samenvatting Async await:
-Normaal gesproken leest Javascript code chronologisch van boven naar beneden. In de onderstaande code zal
+Korte samenvatting van looping in Javascript:
 
-voert één taak per keer uit
+I is een conventie die vaak gebruik wordt in for loops om aan
+
+De uitkomst van de onderdstaande code is dat er vijf keer Hello world wordt logt in de console.
+
+``` js
+for (let i = 0; step < 5; i++) {
+  console.log('Hello world');
+}
+```
+
+https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Loops_and_iteration
+https://www.youtube.com/watch?v=Kn06785pkJg
+
+Hierna ben ik samen met een deel van mijn support groep gaan zitten en hebben we de Json file ingeladen. Hierna zijn we gaan kijken naar manieren om hoe we de dataset kunnen opschonen. Mijn doel is om de antwoorden die bestaan uit meerde antwoorden, op te schonen. Dit wil ik doen door de antwoorden in een array te zetten. Na wat research lijkt split() de beste manier te zijn. Het lukt me nog niet om de functie toe te passen op één speciefieke vraag die meerdere keren terugkomt. 
 
 ```Js
-console.log('hallo')
-console.log('tot ziens')
+const split = 'Hello World. How are you doing?'     
+const splittest = split.split(' ', 3).                 
+console.log(splittest)
 ```
 
 
 
 ## dag 4 (donderdag 28-10-21):
 
+De afgelopen dagen merkte ik dat ik voor mijn gevoel achter op de rest begon te raken. Het probleem waar ik voornamelijk tegen aan loop is dat ik niet weet waar ik naar moet zoeken. De reden van dit probleem is denk ik mijn beperkte kennis over Javascript. Ik heb daarom besloten om vandaag naar Robert te gaan en het met hem te hebben over de problemen die ik ervaar. Het was een fijn gesprek waar ik veel uit heb kunnen halen. 
+
+Na de korte presentatie van gister over functional programming is het mij nog niet helemaal duidelijk wat het verschil is tussen functional en object oriented programming. Wegens deze reden heb ik me verder verdiept in het onderwerp.
+
+bevindingen:
+Functional programming bevat vooral pure functions. Een pure function voldoet minimaal aan twee eigenschappen. Ten eerste geeft een pure function altijd dezelfde waarde. Een pure function heeft ook geen zogenamade side-effcts. Dit wil zeggen dat.
+
+let is per definitie geen pure functions, omdat het met de tijd veranderd kan worden 
+
+``` js
+function multiply(a, b) {
+  return a * b;
+}
+```
+In de onderstaande code zie je twee voorbeelden van impure functions. Het eerste voorbeeld is impure, omdat de functie afhangt van een variable. En de tweede fucntion is impure, omdat de functie meerdere taken (side-effect) betreft.  
+
+``` js
+ because it causes a side-effect by logging to the console.
+
+let heightRequirement = 46;
+
+function canRide(height) {
+  return height >= heightRequirement;
+}
+
+function multiply(a, b) {
+  console.log('Arguments: ', a, b);
+  return a * b;
+}
+```
+
+De voordelen van functional programming:
+- minder 'prone to error', omdat je minder afhankelijk bent van variabelen.
+
+[Dit](https://opensource.com/article/17/6/functional-javascript) artikel heeft mij geholpen met het begrijpen van functional programming.
+
+
 ## dag 5 (vrijdag 29-10-21):
+We zijn de dag begonnen met een korte uitleg over debuggen en
 
 
 
