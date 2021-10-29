@@ -96,6 +96,8 @@ De voordelen van functional programming:
 ## dag 5 (vrijdag 29-10-21):
 We zijn de dag begonnen met een korte uitleg over debuggen en
 
+De afgelopen dagen heb ik veel geleerd over Javascript en ik vind dat het vandaag tijd is om het te proberen toe te passen op mijn eigen code.
+
 
 
 
