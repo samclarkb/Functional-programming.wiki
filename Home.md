@@ -7,3 +7,7 @@ In het [Logboek](https://github.com/samclarkb/Functional-programming/wiki/Logboe
 ## :pencil: Evaluatie 
 
 Op [deze](https://github.com/samclarkb/Functional-programming/wiki/Evaluatie) pagina beschrijf ik hoe ik de afgelopen 9 dagen vond gaan.
+
+## :ledger: Notities 
+
+[Hier](https://github.com/samclarkb/Functional-programming/wiki/Evaluatie) vind je alle notities die ik geschreven heb.
