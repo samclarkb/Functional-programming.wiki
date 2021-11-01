@@ -10,4 +10,4 @@ Op [deze](https://github.com/samclarkb/Functional-programming/wiki/Evaluatie) pa
 
 ## :ledger: Notities 
 
-[Hier](https://github.com/samclarkb/Functional-programming/wiki/_new) vind je alle notities die ik geschreven heb.
+[Hier](https://github.com/samclarkb/Functional-programming/wiki/Notities) vind je alle notities die ik geschreven heb.
