@@ -6,4 +6,4 @@ In het [Logboek](https://github.com/samclarkb/Functional-programming/wiki/Logboe
 
 ## :pencil: Evaluatie 
 
-Op deze pagina beschrijf ik hoe ik de afgelopen 9 dagen vond gaan.
+Op [deze](https://github.com/samclarkb/Functional-programming/wiki/Evaluatie) pagina beschrijf ik hoe ik de afgelopen 9 dagen vond gaan.
