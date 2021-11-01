@@ -99,31 +99,15 @@ We zijn de dag begonnen met een korte uitleg over debuggen en
 De afgelopen dagen heb ik veel geleerd over Javascript en ik vind dat het vandaag tijd is om het te proberen toe te passen op mijn eigen code.
 
 
+## dag 6 (maandag 01-11-21):
+
+## dag 7 (dinsdag 02-11-21):
+
+## dag 6 (woensdag 03-11-21):
+
+## dag 7 (donderdag 04-11-21):
 
 
 
-- dag 6 (01-11-21):
-
-- dag 7 (02-11-21):
-
-- dag 8 (03-11-21):
-
-- dag 9 (04-11-21):
-
-- dag 10 (05-11-21):
-
-**-  week 2 recap:**
 
 
-
-- dag 11 (08-11-21):
-
-- dag 12 (09-11-21):
-
-- dag 13 (10-11-21):
-
-- dag 14 (11-11-21):
-
-- dag 15 (12-11-21):
-
-**-  week 3 recap:**
