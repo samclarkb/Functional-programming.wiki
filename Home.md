@@ -1,8 +1,8 @@
 Welcome to the Functional-programming wiki!
 
-## :notebook_with_decorative_cover: [Logboek](https://github.com/samclarkb/Functional-programming/wiki/Logboek-Tech-Track)
+## :notebook_with_decorative_cover: Logboek
 
-In het logboek omschrijf ik per dag wat ik die dag geleerd en gedaan heb.
+In het [Logboek](https://github.com/samclarkb/Functional-programming/wiki/Logboek-Tech-Track) omschrijf ik per dag wat ik die dag geleerd en gedaan heb.
 
 ## :pencil: Evaluatie 
 
