@@ -103,9 +103,9 @@ De afgelopen dagen heb ik veel geleerd over Javascript en ik vind dat het vandaa
 
 ## dag 7 (dinsdag 02-11-21):
 
-## dag 6 (woensdag 03-11-21):
+## dag 8 (woensdag 03-11-21):
 
-## dag 7 (donderdag 04-11-21):
+## dag 9 (donderdag 04-11-21):
 
 
 
