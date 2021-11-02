@@ -2,7 +2,7 @@ Welcome to the Functional-programming wiki!
 
 ## :notebook_with_decorative_cover: Logboek
 
-In het [Logboek](https://github.com/samclarkb/Functional-programming/wiki/Logboek-Functional-Programing) omschrijf ik per dag wat ik die dag geleerd en gedaan heb.
+In het [Logboek](https://github.com/samclarkb/Functional-programming/wiki/Logboek-Functional-Programming) omschrijf ik per dag wat ik die dag geleerd en gedaan heb.
 
 ## :ledger: Notities 
 
