@@ -38,11 +38,12 @@ Het gebruik van functional programming is goed voor een paar redenen.
 https://qvault.io/clean-code/benefits-of-functional-programming/
 
 ## Array Methods 
-Bij het ophalen van de 
+In de eerste week kwam ik veel methods tegen zoals: map, for Each & filter. Deze methods kwamen mij lichtelijk bekend voor, maar ik kon ze zelf niet toepassen. Dit heeft mij doen besluiten hier meer onderzoek naar te doen. Hieronder beschrijf ik per method wat ze inhouden en hoe ze toe te passen zijn.
 
-[Deze](https://www.youtube.com/watch?v=R8rmfD9Y5-c) youtube tutorial heeft me erg gehlopen bij het begrijpen van de meest gebruikte array methods.
+[Deze](https://www.youtube.com/watch?v=R8rmfD9Y5-c) youtube tutorial heeft me geholpen bij het begrijpen van de meest gebruikte array methods.
 
 
 ## Linters
+Een Linter is in principe een tool die je 
 
 ## Promise
