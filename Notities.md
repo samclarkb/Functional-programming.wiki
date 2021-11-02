@@ -1,4 +1,5 @@
 ## Async Await
+Het gastcollege van Joost over async functions was voor mij niet genoeg om dit concept te begrijpen. Hieronder vind je mijn bevinden van het gastcollege van Joost en wat eigen onderzoek betreft async functions.
 
 ## Functional programming
 Na de korte presentatie van Suus over functional programming is het mij nog niet helemaal duidelijk wat het verschil is tussen functional en object oriented programming. Wegens deze reden heb ik me verder verdiept in het onderwerp.
@@ -29,9 +30,10 @@ function multiply(a, b) {
 }
 ```
 
-Het gebruik van functional programming is goed voor een paar redenen.
-
+Het gebruik van functional programming is goed voor een aantal redenen:
 - minder 'prone to error', omdat je minder afhankelijk bent van variabelen.
+- De code is overzichtelijker, omdat je code is opgedeeld in verschillende componenten.
+- Het testen van je code is makkelijker, omdat je minder tot niet afhangt van variabelen.
 
 [Dit](https://opensource.com/article/17/6/functional-javascript) artikel heeft mij geholpen met het begrijpen van functional programming.
 
@@ -88,16 +90,27 @@ in tegenstelling tot de methods hierboven, returnt de forEach method niks. De fo
 
 ```js
 items.forEach((item) => {
-   console.log(item.name // Je krijgt nu alle name's van alle items te zien 
+   console.log(item.name) // Je krijgt nu alle name's van alle items te zien 
 })
 ```
 
-De Some, every, reduces en includes methods licht ik niet uit op de manier waarop ik de bovenstaande functies uitlicht, omdat ik ze minder complex vind. Je gebruikt deze methods op de manier waarop je ook de: Map method, find method en filter method gebruikt.
+De Some en de every methods licht ik niet uit op de manier waarop ik de bovenstaande functies uitlicht, omdat ik ze minder complex vind. Je gebruikt deze methods op de manier waarop je ook de: Map method, find method en filter method gebruikt.
+- De some method kijkt of er binnen een array iets minimaal één keer voorkomt.
+- De every method kijkt of iedere value binnen een array aan een bepaalde state voldoet.
 
 [Deze](https://www.youtube.com/watch?v=R8rmfD9Y5-c) youtube tutorial heeft me geholpen bij het begrijpen van de meest gebruikte array methods.
 
-
 ## Linters
-Een Linter is in principe een tool die je 
+Op advies van Robert ben ik gaan kijken naar een linter die ik kan downloaden voor mijn code editor. Ik heb ervoor gekozen om eslint te downloaden, omdat deze linter veruit het meest wordt gebruik voor Javascript.
+
+Een Linter is een tool die je helpt om je code schoner, consistenter en vrij van errors te schrijven.
 
 ## Promise
+Robert heeft het een keer tijdens een van zijn presentaties gehad over promises binnen Javascript. Ik begreep er toen helemaal niks van, maar ik hoor van studenten en leraren dat het wel een essentieel onderwerp binnen Javascript is. Vandaar dat ik hier zelf nog wat meer onderzoek naar gedaan heb.
+
+De letterlijke vertaling van een promise is een belofte en dat is in feite ook wat een promise binnen Javascript inhoud. Een promise binnen Javascript is een stukje code die iets 'belooft' te doen in de nabije toekomst. Deze belofte kan resolved of rejected als resultaat hebben. Wanneer de promise is resolved is de 'belofte' nagekomen en wanneer de promise rejected is kan je de promise als mislukt beschouwen.
+
+Een promise bevindt zich altijd in één van deze states:
+- _pending_ in afwachting, de promise is nog niet succesvol beëindigt maar ook nog niet mislukt 
+- _fulfilled_ promise is succesvol beëindigt 
+- _rejected_ de promise is mislukt
