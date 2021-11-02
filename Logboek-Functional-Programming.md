@@ -116,6 +116,43 @@ Ik heb het ook voor elkaar gekregen om een externe API in te laden.
 ## dag 7 (dinsdag 02-11-21):
 Vandaag was een goede dag!
 
+De dag begon met een gastcollege van Joost Faber dat ging over asynchrone functions. Ik had hier al wel eens van gehoord en ik heb ook al wel eens met async await gewerkt, maar echt snappen deed ik het niet. Het was een vrij intensief en lang gastcollege. Ik had best wel wat moeite om de stof echt te snappen, maar na wat verder onderzoek is het mij nu gelukkig wel duidelijk. Vind [hier](https://github.com/samclarkb/Functional-programming/wiki/Notities#async-await) mijn aantekeningen/bevindingen van het gastcollege.
+
+Na het gastcollege ben ik gelijk aan de slag gegaan met het bedenken van een concept voor het filteren van de dataset. Na zelf nagedacht te hebben en na wat gesprekken met mede studenten kwam ik op een idee. Uit de dataset haal ik o.a. op hoeveel verschillende luisteraars een specifieke artiest heeft en hoeveel aantal keer een artiest in totaal beluisterd is. Als ik het totaal aantal streams deel door het aantal verschillende luisteraars krijg je het gemiddelde aantal keer dat een luisteraar naar een specifieke artiest heeft geluisterd. Als je die cijfers van alle artiesten met elkaar vergelijkt krijgt je inzicht over wie de meest dedicated fans heeft.
+
+Met de forEach method loop ik door de array en haal ik in dit geval het totaal aantal streams per artiest op. De backticks zorgen ervoor dat ik tekst mee kan geven met de value.
+
+```js
+const aantalKeerBeluisterd = data => {
+	data.artists.artist.forEach(data => {
+		console.log(`${data.name}, aantal keer beluisterd: ${data.playcount}`)
+	})
+}
+``` 
+Output:
+Kanye West, aantal keer beluisterd: 462325305
+
+De onderstaande code zorgt ervoor dat je het totaal aantal luisteraars van een artiest te zien krijgt
+```js
+const aantaLuisteraars = data => {
+	data.artists.artist.forEach(data => {
+		console.log(`${data.name}, aantal luisteraars: ${data.listeners}`)
+	})
+}
+```
+De onderstaande code deelt het totaal aantal streams door het totaal aantal verschillende luisteraars.
+```js
+const gemiddelde = data => {
+	data.artists.artist.forEach(data => {
+		console.log(`${data.name}, Gemiddelde: ${data.playcount / data.listeners}`)
+	})
+}
+```
+
+Ik ben van plan om verder te werken met deze dataset en dit concept, tijdens de aankomende twee vakken.
+
+Ik liep ook al een paar dagen tegen het probleem aan dat ik mijn werk in vscode niet kon committen naar mijn Github repo. Ik heb mijn veranderingen de afgelopen dagen af en toe handmatig naar Github gestuurd door de folder te slepen naar mijn Github repo. Ik heb Robert vandaag gevraagd of hij er even naar wilde kijken. Het duurde zo'n twinitg minuten voordat hij het had opgelost, maar gelukkig is het hem gelukt. Uiteindelijk lag het aan de ssh (Secure Shell-protocolsuite) key. Zover ik het begrepen heb, zorgt de ssh key voor de verbinding tussen Github en je code editor.  
+
 ## dag 8 (woensdag 03-11-21):
 
 ## dag 9 (donderdag 04-11-21):
