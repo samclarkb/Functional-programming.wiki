@@ -43,5 +43,6 @@ Bij het ophalen van de
 [Deze](https://www.youtube.com/watch?v=R8rmfD9Y5-c) youtube tutorial heeft me erg gehlopen bij het begrijpen van de meest gebruikte array methods.
 
 
-
 ## Linters
+
+## Promise
