@@ -92,6 +92,7 @@ items.forEach((item) => {
 })
 ```
 
+De Some, every, reduces en includes methods licht ik niet uit op de manier waarop ik de bovenstaande functies uitlicht, omdat ik ze minder complex vind. Je gebruikt deze methods op de manier waarop je ook de: Map method, find method en filter method gebruikt.
 
 [Deze](https://www.youtube.com/watch?v=R8rmfD9Y5-c) youtube tutorial heeft me geholpen bij het begrijpen van de meest gebruikte array methods.
 
