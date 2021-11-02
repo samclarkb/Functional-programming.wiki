@@ -105,11 +105,13 @@ Nieuwe week, nieuwe kansen. Vorige week werden we voor mijn gevoel erg in het di
 Ik heb me voorgenomen om deze week gewoon te proberen en we zien wel waar we komen 
 
 
-we hebben vandaag twee presentaties/college's gehad
-
-Aan het gastcollege heb ik erg veel gehad. Ik heb nauwelijks ervaring met het schrijven van documentatie op Github.
+we hebben vandaag twee presentaties/college's gehad, eentje die ging over API's en eentje ging over documentatie op Github. Aan het gastcollege over Github heb ik erg veel gehad. Ik heb nauwelijks ervaring met het schrijven van documentatie op Github.
 
 Na het gastcollege ben ik naar huis gegaan en ben ik gelijk aan de slag gegaan met het schrijven van de wiki en de readme.
+
+Ik heb het ook voor elkaar gekregen om een externe API in te laden.
+
+
 
 ## dag 7 (dinsdag 02-11-21):
 
