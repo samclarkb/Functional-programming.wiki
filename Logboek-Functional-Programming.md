@@ -100,10 +100,8 @@ De afgelopen dagen heb ik veel geleerd over Javascript en ik vind dat het vandaa
 
 
 ## dag 6 (maandag 01-11-21):
-Nieuwe week, nieuwe kansen. Vorige week werden we voor mijn gevoel erg in het diepe gegooid en hier had ik veel moeite mee. Om eerlijk te zijn had ik verwacht dat we les zouden krijgen over Javascript, maar in plaats van dat is het voornamelijk zelfstudie. Dit was voor mij een tegenvaller, omdat mijn kennis van Javascript zeer beperkt is als je het vergelijkt met de rest van de klas. 
-
-Ik heb me voorgenomen om deze week gewoon te proberen en we zien wel waar we komen 
-
+Nieuwe week, nieuwe kansen. Vorige week werden we voor mijn gevoel erg in het diepe gegooid en hier had ik veel moeite mee. Om eerlijk te zijn had ik verwacht dat we les zouden krijgen over Javascript, maar in plaats hiervan wordt er voornamelijk uitgegaan van zelfstudie. Dit is voor mij een tegenvaller, omdat mijn kennis van Javascript zeer beperkt is. Ik krijg al snel het gevoel dat ik door de bomen het bos niet meer zie en dit werkt erg frustrerend. 
+Ik heb hier samen met Suus en Robert vorige week goede gesprekken over gehad en dit heeft mij mentaal erg geholpen. Ik vond het vooral fijn dat ze aangaven dat ze studenten ook beoordelen op voortgang, dit gaf mij nog wel hoop om het vak _functional programming_ te halen.
 
 we hebben vandaag twee presentaties/college's gehad, eentje die ging over API's en eentje ging over documentatie op Github. Aan het gastcollege over Github heb ik erg veel gehad. Ik heb nauwelijks ervaring met het schrijven van documentatie op Github, dus vond ik het erg fijn om hier een uitgebreide presentatie over te krijgen. Na het gastcollege ben ik naar huis gegaan en ben ik gelijk aan de slag gegaan met het schrijven van de wiki/readme met de tips van Deanna in het achterhoofd.
 
