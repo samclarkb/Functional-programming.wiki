@@ -100,18 +100,31 @@ De afgelopen dagen heb ik veel geleerd over Javascript en ik vind dat het vandaa
 
 
 ## dag 6 (maandag 01-11-21):
-Nieuwe week, nieuwe kansen. Vorige week werden we voor mijn gevoel erg in het diepe gegooid en hier had ik veel moeite mee. Om eerlijk te zijn had ik verwacht dat we les zouden krijgen over Javascript, maar in plaats van dat is het voornamelijk zelfstudie. Dit was voor mij een tegenvaller, omdat mijn kennis van Javascript zeer beperkt is als je het vergelijkt met de rest van de klas. Dit zorgde er ook voor 
+Nieuwe week, nieuwe kansen. Vorige week werden we voor mijn gevoel erg in het diepe gegooid en hier had ik veel moeite mee. Om eerlijk te zijn had ik verwacht dat we les zouden krijgen over Javascript, maar in plaats van dat is het voornamelijk zelfstudie. Dit was voor mij een tegenvaller, omdat mijn kennis van Javascript zeer beperkt is als je het vergelijkt met de rest van de klas. 
 
 Ik heb me voorgenomen om deze week gewoon te proberen en we zien wel waar we komen 
 
 
-we hebben vandaag twee presentaties/college's gehad, eentje die ging over API's en eentje ging over documentatie op Github. Aan het gastcollege over Github heb ik erg veel gehad. Ik heb nauwelijks ervaring met het schrijven van documentatie op Github.
+we hebben vandaag twee presentaties/college's gehad, eentje die ging over API's en eentje ging over documentatie op Github. Aan het gastcollege over Github heb ik erg veel gehad. Ik heb nauwelijks ervaring met het schrijven van documentatie op Github, dus vond ik het erg fijn om hier een uitgebreide presentatie over te krijgen. Na het gastcollege ben ik naar huis gegaan en ben ik gelijk aan de slag gegaan met het schrijven van de wiki/readme met de tips van Deanna in het achterhoofd.
 
-Na het gastcollege ben ik naar huis gegaan en ben ik gelijk aan de slag gegaan met het schrijven van de wiki en de readme.
+Ik heb het ook voor elkaar gekregen om een externe API in te laden. Ik wilde graag iets doen met muziek, omdat ik van muziek houd en omdat ik al een aantal ideeën in gedachte had voor een eventuele visualisatie. In eerste instantie heb ik mij gericht op de genius API. Na een tijdje rotzooien kwam ik erachter dat je een authorization code nodig had voor deze API en op afraden van Suus heb ik afgezien van deze API. Een medestudent (Lotte) vertelde dat ze ook bezig was met muziek API en zij gaf aan de last.fm API te gebruiken. Deze API is veel minder complex en zeker voor een beginneling zoals ik, lijkt mij dit een veel betere keuze.
 
-Ik heb het ook voor elkaar gekregen om een externe API in te laden.
+Ik laad de externe API op de zelfde manier in als hoe ik de locale json file vorige week in heb geladen. Het enige wat ik nu heb verandert is de locatie van waar de data opgehaald moet worden.
 
-
+```js
+const dataOphalen = () => {
+	fetch(
+		'http://ws.audioscrobbler.com/2.0/?method=chart.gettopartists&limit=10&api_key=05064fdc55f8c3320ca9ed2c12ae1fa4&artist?&format=json'
+	) 
+		.then(response => response.json())
+		.then(data => {
+			console.log(data)
+		})
+		.catch(err => {
+			console.error(err) 
+		})
+}   
+```
 
 ## dag 7 (dinsdag 02-11-21):
 Vandaag was een goede dag!
