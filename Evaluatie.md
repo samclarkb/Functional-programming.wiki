@@ -1,1 +1,9 @@
-Ik heb
+Ik heb de eerste twee weken van de Tech Track als leerzaam, abstract en moeizaam ervaren. Laat ik beginnen met de verbeterpunten, zodat we kunnen eindigen met positiviteit.
+
+Ik heb veel moeite gehad met hoe abstract dit vak is en hoe zelfstandig je te werk moet gaan tijdens de Tech Track.
+
+Ik ben erg blij dat we weer de mogelijkheid hebben om iedere dag naar school te kunnen. Naar mijn idee heb ik in deze twee weken al meer opgestoken dan dat ik heel het blok tech heb gedaan. De voornaamste reden hiervan is dat de afgelopen twee weken zich hebben afgespeeld op school en dat blok tech volledig online werd gehouden. Voor mij is dit een enorm pluspunt wegens verschillende redenen. Ten eerste zijn de presentaties veel interactiever. Dit zorgt ervoor dat er meer vragen worden gesteld en dus tegelijkertijd ook meer kennis wordt gedeeld. Daarnaast zit je de hele dag in een ruimte met studenten die aan het zelfde werken als dat jij aan het doen bent. Dit resulteert erin dat je elkaar helpt, van elkaar leert en dat je samen veel verder komt dan dat je alleen zult komen.
+
+Kwartje gevallen 
+
+Ik kijk met gemixte gevoelens terug op de afgelopen twee weken. Aan de ene kant ben ik erg kritisch, omdat ik mijn resultaat vind tegen vallen ten opzichte van wat mede studenten hebben weten te creëren. Toch ben ik blij dat ik in zo'n korte periode veel nieuwe dingen betreft Javascript en programmeren in het algemeen heb geleerd. Ik vind het vooral fijn dat ik het gevoel van wanhoop heb weten om te toveren naar motivatie om Javascript beter te willen begrijpen. De conclusie is dan ook dat er nog heel veel ruimte voor verbetering is, maar dat de progressie van de afgelopen twee weken mij erg motiveert om verder te gaan met programmeren.
