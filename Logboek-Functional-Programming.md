@@ -107,7 +107,7 @@ we hebben vandaag twee presentaties/college's gehad, eentje die ging over API's 
 
 Ik heb het ook voor elkaar gekregen om een externe API in te laden. Ik wilde graag iets doen met muziek, omdat ik van muziek houd en omdat ik al een aantal ideeën in gedachte had voor een eventuele visualisatie. In eerste instantie heb ik mij gericht op de genius API. Na een tijdje rotzooien kwam ik erachter dat je een authorization code nodig had voor deze API en op afraden van Suus heb ik afgezien van deze API. Een medestudent (Lotte) vertelde dat ze ook bezig was met muziek API en zij gaf aan de last.fm API te gebruiken. Deze API is veel minder complex en zeker voor een beginneling zoals ik, lijkt mij dit een veel betere keuze.
 
-Ik laad de externe API op de zelfde manier in als hoe ik de locale json file vorige week in heb geladen. Het enige wat ik nu heb verandert is de locatie van waar de data opgehaald moet worden.
+Ik laad de externe API op de zelfde manier in als hoe ik de locale json file vorige week in heb geladen. Het enige wat ik nu heb verandert is de locatie van waar de data opgehaald moet worden. In de link die ik fetch zie je de code: 05064fdc55f8c3320ca9ed2c12ae1fa4 staan. Dit is een persoonlijke code die je nodig hebt om data te kunnen fetchen van Last.fm. Je krijgt deze persoonlijke code wanneer je een account aanmaakt bij Last.fm
 
 ```js
 const dataOphalen = () => {
