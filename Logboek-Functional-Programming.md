@@ -114,6 +114,7 @@ Ik heb het ook voor elkaar gekregen om een externe API in te laden.
 
 
 ## dag 7 (dinsdag 02-11-21):
+Vandaag was een goede dag!
 
 ## dag 8 (woensdag 03-11-21):
 
