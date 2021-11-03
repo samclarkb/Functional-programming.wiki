@@ -208,9 +208,9 @@ const printen = data => {
 ## dag 9 (donderdag 04-11-21):
 Ik ben vandaag begonnen met het verwerken van mijn feedback die ik gister van een aantal mede studenten heb gekregen. Zo heb ik de rubric van het vak in de Readme gezet ter verduidelijking. Op aanraden van een student heb ik ook een paar van namen van functions aangepast. De student zei terecht dat mijn functions geen duidelijk namen hebben. Ze gaf me als tip om een function de letterlijke functie als naam te geven. Op deze manier vergeet je nooit waarvoor de functie bedoeld is.
 
-printen = dataPrintenNaarDeConsole 
-gemiddelde = gemiddeldeBerekenen
-sorteren = sorterenVanHoogNaarLaag
+printen = dataPrintenNaarDeConsole.       
+gemiddelde = gemiddeldeBerekenen.    
+sorteren = sorterenVanHoogNaarLaag.   
 
 
 
