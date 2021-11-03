@@ -52,7 +52,8 @@ console.log(splittest)
 ## dag 4 (donderdag 28-10-21):
 De afgelopen dagen merkte ik dat ik voor mijn gevoel achter op de rest begon te raken. Het probleem waar ik voornamelijk tegen aan loop is dat ik niet weet waar ik naar moet zoeken. De reden van dit probleem is denk ik mijn beperkte kennis over Javascript. Ik heb daarom besloten om vandaag naar Robert te gaan en het met hem te hebben over de problemen die ik ervaar. Robert gaf aan dat het niet gek was da
 
-Robert gaf ook aan dat je soms ook gewoon maar moet gaan proberen en dat je vanuit daar wel verder komt.
+Robert gaf ook aan dat je soms ook gewoon maar moet gaan proberen en dat je vanuit daar wel verder komt. 
+
 
 Na de korte presentatie van gister over functional programming is het mij nog niet helemaal duidelijk wat het verschil is tussen functional en object oriented programming. Wegens deze reden heb ik me verder verdiept in het onderwerp. Via deze [link](https://github.com/samclarkb/Functional-programming/wiki/Notities#functional-programming) kom je bij mijn bevindingen van functional programming.
 
