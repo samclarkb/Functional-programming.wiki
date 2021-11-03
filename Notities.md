@@ -101,9 +101,15 @@ De Some en de every methods licht ik niet uit op de manier waarop ik de bovensta
 [Deze](https://www.youtube.com/watch?v=R8rmfD9Y5-c) youtube tutorial heeft me geholpen bij het begrijpen van de meest gebruikte array methods.
 
 ## Linters
-Op advies van Robert ben ik gaan kijken naar een linter die ik kan downloaden voor mijn code editor. Ik heb ervoor gekozen om eslint te downloaden, omdat deze linter veruit het meest wordt gebruik voor Javascript.
+Op advies van Robert ben ik gaan kijken naar een linter die ik kan downloaden voor mijn code editor. Ik heb ervoor gekozen om ESlint te downloaden, omdat deze linter veruit het meest wordt gebruik voor Javascript.
 
-Een Linter is een tool die je helpt om je code schoner, consistenter en vrij van errors te schrijven.
+Een Linter is een tool die je helpt om je code schoon, consistent en vrij van errors te schrijven. De linter waarschuwt je wanneer je iets verkeerds hebt geschreven binnen je code editor. Hij geeft je een waarschuwing d.m.v. een rode kronkellijn onder de betreffende code te zetten. Hieronder zie je een voorbeeld van hoe ESlint een error rapporteert.
+
+![voorbeeld1](https://github.com/samclarkb/Functional-programming/blob/main/images/Schermafbeelding%202021-11-03%20om%2021.45.09.png)
+
+ESlint laat ook zien waar in je projectfolder er zich nog errors bevinden.
+![voorbeeld1](https://github.com/samclarkb/Functional-programming/blob/main/images/Schermafbeelding%202021-11-03%20om%2021.45.18.png)
+
 
 ## Promise
 Robert heeft het een keer tijdens een van zijn presentaties gehad over promises binnen Javascript. Ik begreep er toen helemaal niks van, maar ik hoor van studenten en leraren dat het wel een essentieel onderwerp binnen Javascript is. Vandaar dat ik hier zelf nog wat meer onderzoek naar gedaan heb.
