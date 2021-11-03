@@ -133,6 +133,41 @@ Ik liep ook al een paar dagen tegen het probleem aan dat ik mijn werk in vscode 
 
 ## dag 8 (woensdag 03-11-21):
 
+Ik heb vandaag code comments toegevoegd aan mijn code om ervoor te zorgen dat ik niet vergeet wat ik heb gedaan. Het schrijven van de comments werkte ook een beetje als een test om te kijken of ik wel begrijp wat ik heb gedaan. 
+
+```js
+console.log(`De gemiddelde ${Math.round(data.name)} luisteraar heeft naar ${data.playcount / data.listeners
+} nummers geluisterd van ${Math.round(data.name)}`
+```
+
+```js
+console.log(Math.round`De gemiddelde ${data.name} luisteraar heeft naar ${data.playcount / data.listeners} nummers geluisterd van ${data.name}`
+```
+
+```js
+const gemiddelde = data => {
+	data.artists.artist.forEach(data => {
+		let berekening = data.playcount / data.listeners
+		console.log(
+			`De gemiddelde ${data.name} luisteraar heeft naar ${Math.round(
+				berekening
+			)} nummers geluisterd van ${data.name}`
+		) // Ik deel hier het totale aantal streams door het totaal aantal verschillende listeners, zodat ik het gemiddelde aantal nummers per luisteraar krijg
+	})
+}
+```
+
+```js
+const vergelijking = (a, b) => {
+	return a - b
+}
+const cijfers = [5, 9, 3, 10, 1, 4, 12]
+
+cijfers.sort(vergelijking)
+
+console.log(cijfers)
+```
+
 ## dag 9 (donderdag 04-11-21):
 
 
