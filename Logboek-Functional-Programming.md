@@ -133,7 +133,9 @@ Ik liep ook al een paar dagen tegen het probleem aan dat ik mijn werk in vscode 
 
 ## dag 8 (woensdag 03-11-21):
 
-Ik heb vandaag code comments toegevoegd aan mijn code om ervoor te zorgen dat ik niet vergeet wat ik heb gedaan. Het schrijven van de comments werkte ook een beetje als een test om te kijken of ik wel begrijp wat ik heb gedaan. 
+Ik heb vandaag code comments toegevoegd aan mijn code om ervoor te zorgen dat ik niet vergeet wat ik heb gedaan. Het schrijven van de comments doe ik ook om mezelf te testen of ik nog begrijp wat voor code ik heb geschreven. Na het schrijven van de code comments was ik opgelucht omdat ik alles nog begreep, alleen vond ik dat de code zeker nog wel een paar functions miste.
+
+Naar aanleiding van dit gemis ben ik gaan kijken naar wat voor functions ik nog eventueel kan toevoegen. Het stoorde mij dat mijn berekening refereert naar een cijfer dat niet afgerond is. En omdat het cijfer een gemiddeld aantal keer dat iemand naar een artiest heeft geluisterd moet voorstellen, Leek mij het wel zo logisch om dit cijfer af te ronden. Na wat onderzoek gedaan te hebben kwam ik er al gauw achter dat ik de method _Math.round_ nodig had. Hier onder zie je een aantal voorbeelden van wat ik heb geprobeerd.
 
 ```js
 console.log(`De gemiddelde ${Math.round(data.name)} luisteraar heeft naar ${data.playcount / data.listeners
@@ -143,6 +145,8 @@ console.log(`De gemiddelde ${Math.round(data.name)} luisteraar heeft naar ${data
 ```js
 console.log(Math.round`De gemiddelde ${data.name} luisteraar heeft naar ${data.playcount / data.listeners} nummers geluisterd van ${data.name}`
 ```
+
+Na lang ermee gezeten te hebben ben ik naar Suus gegaan om samen tot een oplossing te komen. Het probleem zat hem erin dat ik de hele string wilde afronden, maar dat kan natuurlijk niet. Ik heb het opgelost door de berekening in een const te zetten en vervolgens Math.round toe te passen op alleen de berekening.
 
 ```js
 const gemiddelde = data => {
@@ -157,8 +161,14 @@ const gemiddelde = data => {
 }
 ```
 
+Nu wilde ik de output ook nog sorteren op chronologische volgorde. Ik kwam er al gauw achter hoe ik de cijfers in chronologische volgorde kan zetten, alleen was het voor mij een opgave om dit toe te passen op de externe API. 
+Hieronder een voorbeeld van hoe je cijfers op chronologische volgorde kan zetten.
+
 ```js
 const vergelijking = (a, b) => {
+        // < 0, a komt vooraan 
+        // 0, blijft hetzelfde
+        // > 0 b komt vooraan
 	return a - b
 }
 const cijfers = [5, 9, 3, 10, 1, 4, 12]
