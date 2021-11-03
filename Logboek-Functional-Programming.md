@@ -178,7 +178,32 @@ cijfers.sort(vergelijking)
 console.log(cijfers)
 ```
 
-Na redelijk lange tijd heb ik het gelukkig uitgevogeld. 
+Na redelijk lange tijd heb ik een manier gevonden om de functie toe te passen op de dataset van de API. Tijdens het schrijven van de functie kwam ik er ook achter dat ik een andere functie had geschreven die meerdere taken had. Dit voldoet niet aan de eisen van functional programming, dus heb ik dit ook gelijk aangepast. 
+code incl. code comments:
+
+```js
+const gemiddelde = data => {
+	data.artists.artist.forEach(data => {
+		data.average = data.playcount / data.listeners
+		// Ik deel hier het totale aantal streams door het totaal aantal verschillende listeners, zodat ik het gemiddelde aantal nummers per luisteraar krijg
+	})
+}
+
+const sorteren = data => {
+	// functie voor het
+	data.artists.artist.sort((a, b) => b.average - a.average) // ik doe zet b voor a, omdat ik het hoogste cijfer bovenaan de lijst wil hebben.
+}
+
+const printen = data => {
+	data.artists.artist.forEach(data => {
+		console.log(
+			`De gemiddelde ${data.name} luisteraar heeft naar ${Math.round(
+				data.average
+			)} nummers geluisterd van ${data.name}`
+		)
+	})
+}
+```
 
 ## dag 9 (donderdag 04-11-21):
 
