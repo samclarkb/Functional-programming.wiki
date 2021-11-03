@@ -206,6 +206,7 @@ const printen = data => {
 ```
 
 ## dag 9 (donderdag 04-11-21):
+Ik ben vandaag begonnen met het verwerken van mij feedback die ik gister van een aantal mede studenten heb gekregen.
 
 
 
