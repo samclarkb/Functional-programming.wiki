@@ -178,6 +178,8 @@ cijfers.sort(vergelijking)
 console.log(cijfers)
 ```
 
+Na redelijk lange tijd heb ik het gelukkig uitgevogeld. 
+
 ## dag 9 (donderdag 04-11-21):
 
 
