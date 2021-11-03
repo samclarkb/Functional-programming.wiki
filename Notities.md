@@ -107,8 +107,7 @@ Een Linter is een tool die je helpt om je code schoon, consistent en vrij van er
 
 ![voorbeeld1](https://github.com/samclarkb/Functional-programming/blob/main/images/Schermafbeelding%202021-11-03%20om%2021.45.09.png)
 
-ESlint laat ook zien waar in je projectfolder er zich nog errors bevinden.
-
+ESlint laat ook zien waar in je projectfolder er zich nog errors bevinden.  
 ![voorbeeld1](https://github.com/samclarkb/Functional-programming/blob/main/images/Schermafbeelding%202021-11-03%20om%2021.45.18.png)
 
 
