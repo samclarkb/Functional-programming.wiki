@@ -35,10 +35,19 @@ De afgelopen dagen merkte ik dat ik voor mijn gevoel achter op de rest begon te 
 Na de korte presentatie van gister over functional programming is het mij nog niet helemaal duidelijk wat het verschil is tussen functional en object oriented programming. Wegens deze reden heb ik me verder verdiept in het onderwerp. Via deze [link](https://github.com/samclarkb/Functional-programming/wiki/Notities#functional-programming) kom je bij mijn bevindingen van functional programming.
 
 ## dag 5 (vrijdag 29-10-21):
-We zijn de dag begonnen met een korte uitleg over debuggen en
+We zijn de dag begonnen met een korte uitleg over debugging en refactoring. Ik vond het fijn om te zien dat ook iemand zoals Robert tegen dezelfde problemen aan loopt als ik. Dit gaf me weer wat vertrouwen en motivatie. De afgelopen dagen heb ik veel geleerd over Javascript en ik vind dat het vandaag tijd is om het te proberen toe te passen op mijn eigen code.
 
-De afgelopen dagen heb ik veel geleerd over Javascript en ik vind dat het vandaag tijd is om het te proberen toe te passen op mijn eigen code.
+Na wat 'geklooid' te hebben is mij eindelijk iets gelukt. Het stelt niet veel voor, maar ik krijg het nu voor elkaar om een value in alleen kleine letters weer te geven. 
 
+```js
+function removeCapitals(data) {
+	for (let i = 0; i < data.length; i++) { // door < data.length mee te geven zeg je dat de functie door de hele dataset heen loopt
+		data[i]['Wat is je favoriete windrichting?'] = // hier geef ik aan om welke vraag het gaat
+			data[i]['Wat is je favoriete windrichting?'].toLowerCase() // Met .toLowerCase zet ik het om naar alleen kleine letter
+	}
+} 
+```
+Nadat er vandaag eindelijk iets gelukt is, heb ik meer vertrouwen in volgende week. Mijn plan voor volgende is om iedere dag tot laat op school te blijven, zodat ik altijd iets kan vragen aan of studenten of leraren. Het is dan ook mijn voornemen om volgende week veel meer vragen te stellen dan dat ik deze week gedaan heb. Ik ben anders bang dat ik weer te lang voor mijn scherm sta te staren zonder dat er iets nuttigs gebeurd. Ik heb ook met Lotte afgesproken om naast elkaar te zitten tijdens het werken op school. Ik heb dit met Lotte afgesproken, omdat wij een beetje op het zelfde niveau zitten qua kennis.
 
 ## dag 6 (maandag 01-11-21):
 Nieuwe week, nieuwe kansen. Vorige week werden we voor mijn gevoel erg in het diepe gegooid en hier had ik veel moeite mee. Om eerlijk te zijn had ik verwacht dat we les zouden krijgen over Javascript, maar in plaats hiervan wordt er voornamelijk uitgegaan van zelfstudie. Dit is voor mij een tegenvaller, omdat mijn kennis van Javascript zeer beperkt is. Ik krijg al snel het gevoel dat ik door de bomen het bos niet meer zie en dit werkt erg frustrerend. 
@@ -190,7 +199,7 @@ Daarna heb ik mijn code comments nog eens goed bestudeerd. Dit heb ik gedaan om 
 
 Nieuwe oplossing:
 
-''' js
+``` js
 const gemiddeldeBerekenen = data => {
 	data.artists.artist.forEach(data => {
 		// Ik maak hier een nieuwe property genaamd average aan
@@ -200,7 +209,7 @@ const gemiddeldeBerekenen = data => {
 		data.average = Math.round(data.average)
 	})
 }
-'''
+```
 
 Hierna ben ik mijn Github langsgelopen om te kijken of er nog iets mist. Dit was naar mijn idee gelukkig niet het geval, dus was het voor mij tijd om mijn Github repo in te leveren. Na het inleveren heb ik me nog wel voorbereid op het beoordelingsgesprek. Dit heb ik gedaan door mijn Github repo een paar keer goed door te nemen.
 
