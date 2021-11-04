@@ -1,6 +1,3 @@
-## Async Await
-Het gastcollege van Joost over async functions was voor mij niet genoeg om dit concept te begrijpen. Hieronder vind je mijn bevinden van het gastcollege van Joost en wat eigen onderzoek betreft async functions.
-
 ## Functional programming
 Na de korte presentatie van Suus over functional programming is het mij nog niet helemaal duidelijk wat het verschil is tussen functional en object oriented programming. Wegens deze reden heb ik me verder verdiept in het onderwerp.
 
@@ -120,3 +117,4 @@ Een promise bevindt zich altijd in één van deze states:
 - _pending_ in afwachting, de promise is nog niet succesvol beëindigt maar ook nog niet mislukt 
 - _fulfilled_ promise is succesvol beëindigt 
 - _rejected_ de promise is mislukt
+
