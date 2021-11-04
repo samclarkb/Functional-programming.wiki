@@ -19,27 +19,9 @@ const test = fetch('./dataset.json')
 ```
 
 ## dag 3 (woensdag 27-10-21):
+Vandaag kwam ik erg moeilijk van start. Ik wist eigenlijk niet zo goed wat ik wil opschonen in de dataset, laat staan dat ik weet hoe ik de dataset moet opschonen. Ik heb toen besloten om wat informatie op te zoeken betreft veel voorkomende array methods. Dit omdat ik merkte dat je deze methods erg bruikbaar zijn bij het opschonen en manipuleren van data. [Hier ](https://github.com/samclarkb/Functional-programming/wiki/Notities#array-methods) vind je een overzicht van mijn bevindingen. 
 
-Tijdens het zoeken naar oplossingen kwam ik regelmatig functions tegen die async await gebruikte. Dit kwam mij bekend voor alleen wist ik niet meer hoe dit precies werkte. [Dit] youtube filmpje heeft mij geholpen bij het opschroeven van mijn kennis over looping in Javascript.
-
-Korte samenvatting van looping in Javascript:
-
-I is een conventie die vaak gebruik wordt in for loops om aan
-
-De uitkomst van de onderdstaande code is dat er vijf keer Hello world wordt logt in de console.
-
-``` js
-for (let i = 0; step < 5; i++) {
-  console.log('Hello world');
-}
-```
-
-https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Loops_and_iteration
-https://www.youtube.com/watch?v=Kn06785pkJg
-
-Hierna ben ik samen met een deel van mijn support groep gaan zitten en hebben we de Json file op een andere manier ingeladen. 
-
-Hierna zijn we gaan kijken naar manieren om hoe we de dataset kunnen opschonen. Mijn doel is om de antwoorden die bestaan uit meerde antwoorden, op te schonen. Dit wil ik doen door de antwoorden in een array te zetten. Na wat research lijkt split() de beste manier te zijn. Het lukt me nog niet om de functie toe te passen op één speciefieke vraag die meerdere keren terugkomt. 
+Nu ik meer wist over array methods wilde ik een poging wagen om een functie te schrijven die doet aan data cleaning. Mijn doel is om de antwoorden die bestaan uit meerde antwoorden, op te schonen. Dit wil ik doen door de antwoorden in een array te zetten. Na wat research lijkt split() de beste manier te zijn. Het lukt me nu om van een string een array te maken. Het lukt me alleen nog niet om deze functie toe te passen op de dataset.
 
 ```Js
 const split = 'Hello World. How are you doing?'     
@@ -47,18 +29,10 @@ const splittest = split.split(' ', 3).
 console.log(splittest)
 ```
 
-
-
 ## dag 4 (donderdag 28-10-21):
-De afgelopen dagen merkte ik dat ik voor mijn gevoel achter op de rest begon te raken. Het probleem waar ik voornamelijk tegen aan loop is dat ik niet weet waar ik naar moet zoeken. De reden van dit probleem is denk ik mijn beperkte kennis over Javascript. Ik heb daarom besloten om vandaag naar Robert te gaan en het met hem te hebben over de problemen die ik ervaar. Robert gaf aan dat het niet gek was da
-
-Robert gaf ook aan dat je soms ook gewoon maar moet gaan proberen en dat je vanuit daar wel verder komt. 
-
+De afgelopen dagen merkte ik dat ik voor mijn gevoel achter op de rest begon te raken. Het probleem waar ik voornamelijk tegen aan loop is dat ik niet weet waar ik naar moet zoeken. De reden van dit probleem is denk ik mijn beperkte kennis over Javascript. Ik heb daarom besloten om vandaag naar Robert te gaan en het met hem te hebben over de problemen die ik ervaar. Robert gaf aan, gezien mijn achtergrond, dat het niet gek is dat ik er zoveel moeite mee heb en dat ik me daardoor niet moet laten ontmoedigen. Robert gaf ook aan dat iedereen wordt beoordeeld op zijn eigen voortgang
 
 Na de korte presentatie van gister over functional programming is het mij nog niet helemaal duidelijk wat het verschil is tussen functional en object oriented programming. Wegens deze reden heb ik me verder verdiept in het onderwerp. Via deze [link](https://github.com/samclarkb/Functional-programming/wiki/Notities#functional-programming) kom je bij mijn bevindingen van functional programming.
-
-
-
 
 ## dag 5 (vrijdag 29-10-21):
 We zijn de dag begonnen met een korte uitleg over debuggen en
@@ -72,7 +46,7 @@ Ik heb hier samen met Suus en Robert vorige week goede gesprekken over gehad en 
 
 we hebben vandaag twee presentaties/college's gehad, eentje die ging over API's en eentje ging over documentatie op Github. Aan het gastcollege over Github heb ik erg veel gehad. Ik heb nauwelijks ervaring met het schrijven van documentatie op Github, dus vond ik het erg fijn om hier een uitgebreide presentatie over te krijgen. Na het gastcollege ben ik naar huis gegaan en ben ik gelijk aan de slag gegaan met het schrijven van de wiki/readme met de tips van Deanna in het achterhoofd.
 
-Ik heb het ook voor elkaar gekregen om een externe API in te laden. Ik wilde graag iets doen met muziek, omdat ik van muziek houd en omdat ik al een aantal ideeën in gedachte had voor een eventuele visualisatie. In eerste instantie heb ik mij gericht op de genius API. Na een tijdje rotzooien kwam ik erachter dat je een authorization code nodig had voor deze API en op afraden van Suus heb ik afgezien van deze API. Een medestudent (Lotte) vertelde dat ze ook bezig was met muziek API en zij gaf aan de last.fm API te gebruiken. Deze API is veel minder complex en zeker voor een beginneling zoals ik, lijkt mij dit een veel betere keuze.
+Ik heb het ook voor elkaar gekregen om een externe API in te laden. Ik wilde graag iets doen met muziek, omdat ik van muziek houd en omdat ik al een aantal ideeën in gedachte had voor een eventuele visualisatie. In eerste instantie heb ik mij gericht op de genius API. Na een tijdje rotzooien kwam ik erachter dat je een authorization code nodig had voor deze API en op afraden van Suus heb ik afgezien van deze API. Een medestudent (Lotte) vertelde dat ze ook bezig was met muziek API en zij gaf aan de last.fm API te gebruiken. Deze API is veel minder complex en zeker voor een beginneling zoals ik, lijkt mij dit een veel betere keuze. [Hier](https://github.com/samclarkb/Functional-programming#readme) vind je de link naar mijn Readme.
 
 Ik laad de externe API op de zelfde manier in als hoe ik de locale json file vorige week in heb geladen. Het enige wat ik nu heb verandert is de locatie van waar de data opgehaald moet worden. In de link die ik fetch zie je de code: 05064fdc55f8c3320ca9ed2c12ae1fa4 staan. Dit is een persoonlijke code die je nodig hebt om data te kunnen fetchen van Last.fm. Je krijgt deze persoonlijke code wanneer je een account aanmaakt bij Last.fm
 
@@ -212,7 +186,23 @@ printen = dataPrintenNaarDeConsole.
 gemiddelde = gemiddeldeBerekenen.    
 sorteren = sorterenVanHoogNaarLaag.   
 
+Daarna heb ik mijn code comments nog eens goed bestudeerd. Dit heb ik gedaan om me zo goed mogelijk voor te bereiden op de beoordelingsgesprekken van morgen. Ik heb de code comments ook aangepast op een manier dat een leek ook weet wat er gebeurd in mijn code. Tijdens het bestuderen van mijn code viel mij ook op dat het gemiddelde pas wordt afgerond wanneer de console.log plaats vindt. Het lijkt mij een beter idee om de Math.round in de _berekening_ functie te zetten. Je wilt de data niet manipuleren in dezelfde function als waarin de return/console.log plaats vind. Dit voldoet niet aan functional programming en mocht je de data ergens anders nog nodig hebben is het in dit geval niet afgerond.
 
+Nieuwe oplossing:
+
+''' js
+const gemiddeldeBerekenen = data => {
+	data.artists.artist.forEach(data => {
+		// Ik maak hier een nieuwe property genaamd average aan
+		// Ik deel hier het totale aantal streams door het totaal aantal verschillende listeners, zodat ik het gemiddelde aantal nummers per luisteraar krijg
+		data.average = data.playcount / data.listeners
+		// Hier rond ik het gemiddelde af naar een rond getal
+		data.average = Math.round(data.average)
+	})
+}
+'''
+
+Hierna ben ik mijn Github langsgelopen om te kijken of er nog iets mist. Dit was naar mijn idee gelukkig niet het geval, dus was het voor mij tijd om mijn Github repo in te leveren. Na het inleveren heb ik me nog wel voorbereid op het beoordelingsgesprek. Dit heb ik gedaan door mijn Github repo een paar keer goed door te nemen.
 
 
 
