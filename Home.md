@@ -1,4 +1,4 @@
-Welcome to the Functional-programming wiki!
+Welkom op mijn Wiki van de repo Funtional programming!
 
 ## :notebook_with_decorative_cover: Logboek
 
